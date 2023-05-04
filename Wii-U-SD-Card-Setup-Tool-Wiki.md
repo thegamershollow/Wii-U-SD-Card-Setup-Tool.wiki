@@ -10,10 +10,10 @@ The Wii U SD card setup tool, is a python based tool that streamlines the proces
 
 There are 4 main functions of this tool.
 
-- The Base File Downloader
-- The Wii U Homebrew App Downloader
-- The vWii (Virtual Wii) Mod File Downloader
-- The vWii Homebrew App Downloader
+- [🔗](https://github.com/thegamershollow/Wii-U-SD-Card-Setup-Tool/wiki/Wii-U-SD-Card-Setup-Tool-Wiki#the-base-file-downloader) The Base File Downloader
+- [🔗](https://github.com/thegamershollow/Wii-U-SD-Card-Setup-Tool/wiki/Wii-U-SD-Card-Setup-Tool-Wiki#the-wii-u-homebrew-app-downloader) The Wii U Homebrew App Downloader
+- [🔗](https://github.com/thegamershollow/Wii-U-SD-Card-Setup-Tool/wiki/Wii-U-SD-Card-Setup-Tool-Wiki#the-vwii-virtual-wii-mod-file-downloader) The vWii (Virtual Wii) Mod File Downloader
+- [🔗](https://github.com/thegamershollow/Wii-U-SD-Card-Setup-Tool/wiki/Wii-U-SD-Card-Setup-Tool-Wiki#the-vwii-homebrew-app-downloader) The vWii Homebrew App Downloader
 
 ### The Base File Downloader
 
