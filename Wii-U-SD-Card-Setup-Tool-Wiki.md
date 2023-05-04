@@ -1,4 +1,4 @@
-# Wii U SD Card Setup Tool Wiki
+## About
 
 The Wii U SD card setup tool, is a python based tool that streamlines the process of homebrewing a Wii U console. This tool does not tell you how to jailbreak your Wii U, a guide on how to do that can be found [HERE](https://thegamershollow.github.io/).
 
